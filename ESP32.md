@@ -1,5 +1,9 @@
 # Sparkfun ESP32 Thing
-[[SBC1901]](https://github.com/btabuenca/SBC-Pot/tree/master/src-arduino) Incluir el enlace (https://dl.espressif.com/dl/package_esp32_index.json) en las preferencias del entorno / gestor de URLs adicionales de tarjetas.
+## Librerías
+* VEML7700: librería externa para la lectura del sensor de luminosidad a través de una función preparada.
+* IAQcore: librería externa para la lectura del sensor de calidad de aire a través de una función que devuelve la cantidad de partículas por millón de dióxido de carbono en el aire.
+* arduino-sht: librería externa adaptada para el sensor SHT85 utilizado en el sistema para leer la humedad y temperatura relativas.
+[[SBC1901]](https://github.com/btabuenca/SBC-Pot/tree/master/src-arduino) 
 
 
 
