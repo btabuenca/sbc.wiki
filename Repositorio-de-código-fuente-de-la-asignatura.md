@@ -1,4 +1,8 @@
 # Sistemas Basados en Computador
-## 2019-2020
+## Clasificación por procesador
+### UP squared
+### ESP32
+
+## Clasificación por curso lectivo
 ### [Grupo 1](https://github.com/btabuenca/SBC-Pot)
 
