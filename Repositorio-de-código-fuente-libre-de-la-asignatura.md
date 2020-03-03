@@ -1,6 +1,4 @@
 # Sistemas Basados en Computador
-
-Repositorio de código fuente libre de la asignatura
 ## 2019-2020
 ### Grupo 1
 
