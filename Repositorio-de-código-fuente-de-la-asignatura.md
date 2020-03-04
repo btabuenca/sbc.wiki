@@ -12,4 +12,5 @@ Esta wiki indexa el trabajo desarrollado en la asignatura por los diferentes gru
 * SBC1905 - Pasto Natural. [[repo Up2]](https://github.com/btabuenca/backmaceta). [[repo ESP]](https://github.com/btabuenca/espmaceta)
 * SBC1906 - [Jardín vertical](https://github.com/btabuenca/VerticallyGardened)
 * SBC1908 - Detección de coches con [[ESP-EYE espressif]](https://github.com/btabuenca/ESP-Stream)
+* SBC1910 - [Cultivo hidropónico](https://github.com/btabuenca/CultivoHidroponico)
 
