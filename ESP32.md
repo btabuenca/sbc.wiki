@@ -1,4 +1,4 @@
-# Sparkfun ESP32 Thing
+# ESP8266, Sparkfun ESP32 Thing, Espressif ESP32
 ## Librerías
 * Adafruit_VEML7700.h -> Una librería que facilita el uso del sensor VEML7700. Nos da flexibilidad a la hora de configurarlo, pues define macros y constantes muy útiles. Se busca por el nombre Adafruit VEML7700 Library. [[adafruit]](https://github.com/adafruit/Adafruit_VEML7700)
 * arduino-sht: librería externa adaptada para el sensor SHT85 utilizado en el sistema para leer la humedad y temperatura relativas.
