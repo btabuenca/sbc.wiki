@@ -5,7 +5,7 @@
 * ArduinoOTA.h -> Aporta la funcionalidad de Over-the-Air Programming. Viene instalado con el IDE de Arduino. https://github.com/esp8266/Arduino/blob/master/libraries/ArduinoOTA/ArduinoOTA.h
 * ESP8266mDNS.h -> Viene instalado al añadir al IDE de Arduino el soporte para la placa NodeMCU.
 * ESP8266WiFi.h -> Se utiliza, junto con ESP8266mDNS y WiFiUdp para permitir la conexión a internet a través de WiFi. Viene instalado al añadir al IDE de Arduino el soporte para la placa NodeMCU.
-* IAQcore: librería externa para la lectura del sensor de calidad de aire a través de una función que devuelve la cantidad de partículas por millón de dióxido de carbono en el aire.
+* IAQcore: librería externa para la lectura del sensor de calidad de aire a través de una función que devuelve la cantidad de partículas por millón de dióxido de carbono en el aire. [[maarten-pennings]](https://github.com/maarten-pennings/iAQcore)
 * NTPClient -> Aporta capacidad para medir el tiempo que pasa, y así implementar lógica basada en timers. Se instala desde el gestor de arduino, el nombre del paquete es ntpclient. https://github.com/arduino-libraries/NTPClient/blob/master/NTPClient.h 
 * PubSubClient.h -> Esta librería nos da funcionalidad MQTT, necesaria para conectarse a Thingsboard y enviarle los datos de los sensores. Se busca como PubSubClient. https://pubsubclient.knolleary.net/ y https://github.com/knolleary/pubsubclient 
 * SHTSensor.h -> Facilita el uso del sensor SHTXX. Nos facilitará el uso y la configuración de sus parámetros. Se busca como arduino-sht. https://github.com/adafruit/Adafruit_VEML7700
