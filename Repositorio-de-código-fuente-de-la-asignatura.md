@@ -11,4 +11,5 @@ Esta wiki indexa el trabajo desarrollado en la asignatura por los diferentes gru
 * SBC1904 - [Palma de Cyca](https://github.com/btabuenca/sbc-1)
 * SBC1905 - Pasto Natural. [[repo Up2]](https://github.com/btabuenca/backmaceta). [[repo ESP]](https://github.com/btabuenca/espmaceta)
 * SBC1906 - [Jardín vertical](https://github.com/btabuenca/VerticallyGardened)
+* SBC1908 - Gestión del tráfico [[ESP-EYE espressif]](https://github.com/btabuenca/ESP-Stream)
 
