@@ -5,7 +5,7 @@ Esta wiki indexa el trabajo desarrollado en la asignatura por los diferentes gru
 ### [ESP32](https://github.com/btabuenca/sbc/wiki/ESP32)
 
 ## Clasificación por proyecto
-### SBC1901 - [aPot](https://github.com/btabuenca/SBC-Pot)
-### SBC1902 - [Smart FlowerPot](https://github.com/btabuenca/macetero-iot)
-### SBC1903 - [MA-Z](https://github.com/btabuenca/MA-Z)
+* SBC1901 - [aPot](https://github.com/btabuenca/SBC-Pot)
+* SBC1902 - [Smart FlowerPot](https://github.com/btabuenca/macetero-iot)
+* SBC1903 - [MA-Z](https://github.com/btabuenca/MA-Z)
 
