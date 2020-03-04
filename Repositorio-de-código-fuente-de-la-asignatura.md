@@ -4,6 +4,6 @@
 ### [ESP32](https://github.com/btabuenca/sbc/wiki/ESP32)
 
 ## Clasificación por proyecto
-### [aPot](https://github.com/btabuenca/SBC-Pot) SBC1901
-### [Smart FlowerPot](https://github.com/btabuenca/macetero-iot) SBC1902
+### SBC1901 - [aPot](https://github.com/btabuenca/SBC-Pot)
+### SBC1902 - [Smart FlowerPot](https://github.com/btabuenca/macetero-iot)
 
