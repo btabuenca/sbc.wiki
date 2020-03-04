@@ -1,6 +1,6 @@
 ## Librerías
 * requests: librería para la realización de peticiones HTTP/HTTPS para enviar los datos leídos por los sensores a la plataforma de Thingsboard a través del método POST. 
-* smbus2: librería para la lectura de datos de los sensores que utilizan comunicación I2C.  [[smbus2]](https://pypi.org/project/smbus2/) [[kplindegaard]](https://github.com/kplindegaard/smbus2)
+* smbus2: librería para la lectura de datos de los sensores que utilizan comunicación pines I2C.  [[smbus2]](https://pypi.org/project/smbus2/) [[kplindegaard]](https://github.com/kplindegaard/smbus2)
 * mraa: librería para la lectura de datos de los sensores analógicos (I2C, GPIO). [[UP community]](https://wiki.up-community.org/MRAA/UPM) [[IoTdk]](http://iotdk.intel.com/docs/master/mraa/python/)
 * asyncio: libreria para lectura de datos de sensores periódicas gestionando concurrencia. [realpython](https://realpython.com/async-io-python/)
 
