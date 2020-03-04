@@ -4,4 +4,4 @@
 * mraa: librería para la lectura de datos de los sensores analógicos. [UP community](https://wiki.up-community.org/MRAA/UPM)
 * asyncio: libreria para lectura de datos de sensores periódicas gestionando concurrencia. [realpython](https://realpython.com/async-io-python/)
 
-[[SBC1901]](https://github.com/btabuenca/SBC-Pot/tree/master/src-python)
+[[SBC1901]](https://github.com/btabuenca/SBC-Pot/tree/master/src-python) [[SBC1902]](https://github.com/btabuenca/macetero-iot/tree/master/src)
