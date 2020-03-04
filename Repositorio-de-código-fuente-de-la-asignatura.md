@@ -3,6 +3,7 @@
 ### [UP squared](https://github.com/btabuenca/sbc/wiki/UP-squared)
 ### [ESP32](https://github.com/btabuenca/sbc/wiki/ESP32)
 
-## Clasificación por curso lectivo
-### [Grupo 1](https://github.com/btabuenca/SBC-Pot)
+## Clasificación por proyecto
+### [aPot](https://github.com/btabuenca/SBC-Pot)
+### [Smart FlowerPot](https://github.com/btabuenca/macetero-iot)
 
