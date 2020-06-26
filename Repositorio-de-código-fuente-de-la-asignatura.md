@@ -13,4 +13,5 @@ Esta wiki indexa el trabajo desarrollado en la asignatura por los diferentes gru
 * SBC1906 - [Jardín vertical](https://github.com/btabuenca/VerticallyGardened)
 * SBC1908 - Detección de coches con [[ESP-EYE espressif]](https://github.com/btabuenca/ESP-Stream)
 * SBC1910 - [Cultivo hidropónico](https://github.com/btabuenca/CultivoHidroponico)
+* SBC19JV - [Contaminación aire](https://github.com/btabuenca/Sistema-de-contaminacion-del-aire)
 
