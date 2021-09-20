@@ -5,6 +5,7 @@ Esta wiki indexa el trabajo desarrollado en la asignatura por los diferentes gru
 ### [ESP32](https://github.com/btabuenca/sbc/wiki/ESP32)
 
 ## Clasificación por proyecto
+Curso 2019-2020
 * SBC1901 - [aPot](https://github.com/btabuenca/SBC-Pot)
 * SBC1902 - [Smart FlowerPot](https://github.com/btabuenca/macetero-iot)
 * SBC1903 - [MA-Z](https://github.com/btabuenca/MA-Z)
@@ -15,3 +16,18 @@ Esta wiki indexa el trabajo desarrollado en la asignatura por los diferentes gru
 * SBC1910 - [Cultivo hidropónico](https://github.com/btabuenca/CultivoHidroponico)
 * SBC19JV - [Contaminación aire](https://github.com/btabuenca/Sistema-de-contaminacion-del-aire)
 
+Curso 2020-2021
+* SBC2001 - [Hidropónico](xxxxxxx)
+* SBC2002 - [11M](xxxxxxx)
+* SBC2003 - [Macetero](xxxxxxx)
+* SBC2004 - [COVID](xxxxxxx)
+* SBC2005 - [Macetero](xxxxxxx)
+* SBC2006 - [11M](xxxxxxx)
+* SBC2007 - [JardínVertical](xxxxxxx)
+* SBC2008 - [EstacMeteo](xxxxxxx)
+* SBC2009 - [COVID](xxxxxxx)
+* SBC2010 - [COVID](xxxxxxx)
+* SBC2011 - [JardínVertical](xxxxxxx)
+* SBC2012 - [EstacMeteo](xxxxxxx)
+* SBC2013 - [Macetero](xxxxxxx)
+* SBC2014 - [Hidropónico](xxxxxxx)
