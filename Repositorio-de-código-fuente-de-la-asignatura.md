@@ -31,3 +31,17 @@ Curso 2020-2021
 * SBC20G12 - [EstacMeteo](https://github.com/btabuenca/SBC20G12-EstacMeteo)
 * SBC20G13 - [Macetero]TBD(xxxxxxx)
 * SBC20G14 - [Hidropónico](https://github.com/btabuenca/SBC20G14-Hidrop)
+
+
+Curso 2021-2022
+* SBC21G01 - [Cargador eólico inteligente](https://github.com/btabuenca/SBC20G1-Hidrop)
+* SBC21G02 - [xxxxxxx](xxxxxxx)
+* SBC21G03 - [xxxxxxx](xxxxxxx)
+* SBC21G04 - [xxxxxxx](xxxxxxx)
+* SBC21G05 - [xxxxxxx](xxxxxxx)
+* SBC21G06 - [xxxxxxx](xxxxxxx)
+* SBC21G07 - [xxxxxxx](xxxxxxx)
+* SBC21G08 - [xxxxxxx](https://github.com/btabuenca/SBC20G8-EstacMeteo)
+* SBC21G09 - [xxxxxxx](https://github.com/btabuenca/SBC20G8-EstacMeteo)
+* SBC21G10 - [xxxxxxx](https://github.com/btabuenca/SBC20G8-EstacMeteo)
+* SBC21G11 - [xxxxxxx](https://github.com/btabuenca/SBC20G8-EstacMeteo)
