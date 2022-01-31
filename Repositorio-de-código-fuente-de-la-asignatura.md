@@ -35,8 +35,9 @@ Curso 2020-2021
 
 Curso 2021-2022
 * SBC21G01 - [Cargador eólico inteligente](https://github.com/btabuenca/SBC21G01_EstacionEolica)
-* SBC21G02 - [Medidor de calidad de agua](https://github.com/btabuenca/SBC21G02a_CalidadAgua)
-* SBC21G03 - [xxxxxxx](xxxxxxx)
+* SBC21G02a- [Medidor de calidad de agua](https://github.com/btabuenca/SBC21G02a_CalidadAgua)
+* SBC21G02b- [Silla de ruedas autónoma](https://github.com/btabuenca/SBC21G02_SillaAutonoma)
+* SBC21G03 - [Chaleco asistencia ciegos](https://github.com/btabuenca/SBC21G03_SmartVest)
 * SBC21G04 - [xxxxxxx](xxxxxxx)
 * SBC21G05 - [xxxxxxx](xxxxxxx)
 * SBC21G06 - [xxxxxxx](xxxxxxx)
